@@ -223,10 +223,10 @@ I used Claude through a plugin in Visual Studio Code to code the Stack prototype
 | P7 | 29, doctor | Early Oct, before 8 Oct | Own phone | Not clear what the app was | Intro film (8 Oct) |
 | P9 | 65, retired teacher | Early Oct, before 8 Oct | Own phone | The way records are viewed was confusing | List view, then crate view (8 Oct) |
 | P2 | 20, freelancer | About 15 Oct | Own phone | Better than other vinyl apps; wanted social features and a marketplace | Marketplace (17 Oct); Friends (19 Oct) |
-| P5, P6, P8, P10, P11 | Aged 21–59 | 10–20 Oct | Own phones | Liked it; no changes suggested | None |
+| P5, P6, P8, P10, P11 | Aged 21–59 | 10–20 Oct | Own phones | Liked it; no changes suggested | None; confirmed the concept |
 | P1 | 48, vinyl shop owner | 21 Oct | On my phone, at a uni vinyl pop-up | Young people would connect with it; would use it to sell | None; confirmed the Marketplace |
 | P3 | 31, teacher | 21 Oct | Own phone | "Why doesn't this already exist?" | None; confirmed the problem |
-| P12, P13 | Both 21, students and vinyl collectors | 1 Dec | Shown on their laptop, then installed on their own phones | Loved the idea, interface and retro look; asked for it to be released | None; confirmed the target audience and the 70s design |
+| P12, P13 | Both 21, students and vinyl collectors | 1 Dec | Shown on their laptop, then installed on their own phones | Loved the idea, interface and retro look; asked for it to be released | None; confirmed the concept, target audience and 70s design |
 
 ## Appendix B: founder testing
 
