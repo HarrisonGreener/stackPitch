@@ -41,7 +41,7 @@ Independent record shops grew to 499 in 2025 (Paine, 2026). Among 2,500+ vinyl f
 
 ## 5. Early adopters
 
-Following Rogers (2003), Stack targets early adopters first: Manchester collectors aged 18 to 35 who buy records monthly, own 50 or more, already stream and share a home. Second-hand shops are early adopters on the selling side. Testers who fit include a vinyl shop owner (P1), a 20-year-old who would share with her sister (P2), and two 21-year-old student collectors who asked for it to be released (P12, P13).
+Following Rogers (2003), Stack targets early adopters first: Manchester collectors aged 18 to 35 who buy records monthly, own 50 or more, already stream and share a home. Second-hand shops are early adopters on the selling side. Testers who fit: a vinyl shop owner (P1), a 20-year-old sharing with her sister (P2) and two 21-year-old student collectors who asked for its release (P12, P13).
 
 ## 6. Solution
 
