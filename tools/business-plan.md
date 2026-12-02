@@ -2,9 +2,9 @@
 
 Stack lets people play the vinyl and CDs they own on any device, share them with their household and sell them when they are done. Playing your own records is free; Stack earns when people share (Duo £10, Family £19.99 a month), buy the Puck (from £30) or sell on the Marketplace (8% fee).
 
-Eleven testers led to six changes. After a six-month Manchester pilot, the plan forecasts £246k revenue in Year 1, £1.4m in Year 2 and £4.6m in Year 3, breaking even in Q3 of Year 2. I am asking for £200,000.
+Thirteen testers led to six changes. After a six-month Manchester pilot, the plan forecasts £246k revenue in Year 1, £1.4m in Year 2 and £4.6m in Year 3, breaking even in Q3 of Year 2. I am asking for £200,000.
 
-Sections 2 to 12 follow the Lean Canvas (Maurya, 2012), one heading per box.
+Sections 2 to 12 follow the Lean Canvas (Maurya, 2012).
 
 ## 2. Problem
 
@@ -37,11 +37,11 @@ Following Blue Ocean thinking (Kim and Mauborgne, 2005), Stack avoids competing 
 | Serviceable: UK vinyl sales | £174.7m, up 19.9%, highest in about 30 years (BPI, 2026) |
 | Obtainable: Stack's Year 3 revenue | £4.6m, equal to 2.6% of UK vinyl spend |
 
-Independent record shops grew to 499 in 2025 (Paine, 2026), a growing channel. Among 2,500+ vinyl fans surveyed, 84% of Gen Z buy in-store and 76% buy monthly (Music Week, 2025). Half of US vinyl buyers own no record player (Jones, 2023), so people buy to own and listen elsewhere. Manchester has 552,000 residents with a median age of 31 (Manchester City Council, no date); Year 1's 10,000 users is under 2% of them.
+Independent record shops grew to 499 in 2025 (Paine, 2026). Among 2,500+ vinyl fans surveyed, 84% of Gen Z buy in-store and 76% buy monthly (Music Week, 2025). Half of US vinyl buyers own no record player (Jones, 2023), so people buy to own and listen elsewhere. Manchester has 552,000 residents with a median age of 31 (Manchester City Council, no date); Year 1's 10,000 users is under 2% of them.
 
 ## 5. Early adopters
 
-Following Rogers (2003), Stack targets early adopters first: Manchester collectors aged 18 to 35 who buy records monthly, own 50 or more, already stream and share a home. Second-hand shops are early adopters on the selling side. Two testers fit: a vinyl shop owner (P1) and a 20-year-old who would share with her sister (P2).
+Following Rogers (2003), Stack targets early adopters first: Manchester collectors aged 18 to 35 who buy records monthly, own 50 or more, already stream and share a home. Second-hand shops are early adopters on the selling side. Testers who fit include a vinyl shop owner (P1), a 20-year-old who would share with her sister (P2), and two 21-year-old student collectors who asked for it to be released (P12, P13).
 
 ## 6. Solution
 
@@ -116,7 +116,7 @@ This follows Sarasvathy's (2001) effectual logic: build from existing contacts b
 
 ## 13. Customer research and validation
 
-Stack was developed through Ries's (2011) build, measure, learn loop. Eleven people aged 20 to 65 tested the prototype in October 2026, mostly friends and family, which biases feedback positively. Six changes followed (Appendix A):
+Stack was developed through Ries's (2011) build, measure, learn loop. Thirteen people aged 20 to 65 tested the prototype between October and December 2026, mostly friends and family, which biases feedback positively. Six changes followed (Appendix A):
 
 - **Brand:** the black and orange scheme resembled an adult website's branding, so Stack moved to a warm 1970s palette.
 - **Price:** the Puck dropped from £70 to £30.
@@ -226,6 +226,7 @@ I used Claude through a plugin in Visual Studio Code to code the Stack prototype
 | P5, P6, P8, P10, P11 | Aged 21–59 | 10–20 Oct | Own phones | Liked it; no changes suggested | None |
 | P1 | 48, vinyl shop owner | 21 Oct | On my phone, at a uni vinyl pop-up | Young people would connect with it; would use it to sell | None; confirmed the Marketplace |
 | P3 | 31, teacher | 21 Oct | Own phone | "Why doesn't this already exist?" | None; confirmed the problem |
+| P12, P13 | Both 21, students and vinyl collectors | 1 Dec | Shown on their laptop, then installed on their own phones | Loved the idea, interface and retro look; asked for it to be released | None; confirmed the target audience and the 70s design |
 
 ## Appendix B: founder testing
 
