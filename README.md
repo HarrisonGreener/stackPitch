@@ -1,6 +1,6 @@
 # Stack · Pitch
 
-The pitch site for **Stack**, designed and built by Harrison Greener: the 3-minute pitch video, the animated pitch deck, and the live prototype in one page.
+The pitch site for **Stack**, designed and built by Harrison Greener: the 10-minute pitch video, the animated pitch deck, and the live prototype in one page.
 
 - **Pitch site:** https://harrisongreener.github.io/stackPitch/
 - **Prototype:** https://harrisongreener.github.io/stack/
