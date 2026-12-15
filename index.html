@@ -691,10 +691,10 @@ footer .sun{height:10px;background:var(--stripe)}
     <video id="vid" controls playsinline preload="metadata" poster="" hidden></video>
     <div class="poster" id="vidPoster">
       <img src="assets/selector-front.png" alt="">
-      <div><div class="play"><svg viewBox="0 0 24 24" fill="#FFF5E6"><path d="M8 5v14l11-7z"/></svg></div><b>Pitch video coming soon</b><small>3 minutes</small></div>
+      <div><div class="play"><svg viewBox="0 0 24 24" fill="#FFF5E6"><path d="M8 5v14l11-7z"/></svg></div><b>Watch the pitch</b><small>Harrison Greener</small></div>
     </div>
   </div>
-  <div class="vid-row"><span>This copy is compressed so it loads quickly.</span><a class="btn dark" id="ytLink" href="#" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15V9l5.2 3z"/></svg>Watch in full quality on YouTube</a></div>
+  <div class="vid-row"><span>Plays here, or watch it on YouTube.</span><a class="btn dark" id="ytLink" href="#" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15V9l5.2 3z"/></svg>Watch in full quality on YouTube</a></div>
 </div></section>
 
 <!-- ================= DECK ================= -->
@@ -1117,8 +1117,11 @@ const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const money=v=>v>=1e6?'£'+(v/1e6).toFixed(1)+'m':'£'+Math.round(v/1e3)+'k';
 
 /* ---- video: use assets/stack-pitch.mp4 if it exists; YouTube link set here ---- */
-const YT='';// paste the unlisted YouTube link here
+const YT='https://youtu.be/_QRv_iCJJHI',YT_ID='_QRv_iCJJHI';
 if(YT)$('#ytLink').href=YT;else $('#ytLink').style.opacity=.5;
+(()=>{const p=$('#vidPoster');if(!p||!YT_ID)return;p.style.cursor='pointer';p.setAttribute('role','button');p.setAttribute('tabindex','0');p.setAttribute('aria-label','Play the Stack pitch video');
+ const play=()=>{const f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+YT_ID+'?autoplay=1&rel=0&modestbranding=1';f.title='Stack pitch video';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.style.cssText='position:absolute;inset:0;width:100%;height:100%;border:0';$('#vidBox').appendChild(f);p.remove();const sb=$('#sndBtn');if(sb&&sb.classList.contains('on'))sb.click()};
+ p.addEventListener('click',play);p.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();play()}})})();
 fetch('assets/stack-pitch.mp4',{method:'HEAD'}).then(r=>{if(r.ok){const v=$('#vid');v.src='assets/stack-pitch.mp4';v.hidden=false;$('#vidPoster').remove()}}).catch(()=>{});
 
 /* ---- product tour ---- */
