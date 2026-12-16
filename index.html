@@ -684,11 +684,11 @@ footer .sun{height:10px;background:var(--stripe)}
 <!-- ================= VIDEO ================= -->
 <section class="block" id="video"><div class="wrap">
   <div class="kick"><i></i>The pitch</div>
-  <h2 class="big">Stack in ten minutes</h2>
+  <h2 class="big">Stack in three minutes</h2>
   <p class="lead">The problem, the product, and how it makes money.</p>
   <div class="video" id="vidBox">
     <!-- When the video is ready: put it at assets/stack-pitch.mp4 and it will play here automatically -->
-    <video id="vid" controls playsinline preload="metadata" poster="" hidden></video>
+    <video id="vid" controls playsinline preload="metadata" poster="assets/stack-pitch-poster.jpg" hidden></video>
     <div class="poster" id="vidPoster">
       <img src="assets/selector-front.png" alt="">
       <div><div class="play"><svg viewBox="0 0 24 24" fill="#FFF5E6"><path d="M8 5v14l11-7z"/></svg></div><b>Watch the pitch</b><small>Harrison Greener</small></div>
@@ -1117,8 +1117,8 @@ const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const money=v=>v>=1e6?'£'+(v/1e6).toFixed(1)+'m':'£'+Math.round(v/1e3)+'k';
 
 /* ---- video: use assets/stack-pitch.mp4 if it exists; YouTube link set here ---- */
-const YT='https://youtu.be/_QRv_iCJJHI',YT_ID='_QRv_iCJJHI';
-if(YT)$('#ytLink').href=YT;else $('#ytLink').style.opacity=.5;
+const YT='',YT_ID='';// YouTube link for the 3-minute video goes here
+if(YT)$('#ytLink').href=YT;else $('.vid-row').style.display='none';
 (()=>{const p=$('#vidPoster');if(!p||!YT_ID)return;p.style.cursor='pointer';p.setAttribute('role','button');p.setAttribute('tabindex','0');p.setAttribute('aria-label','Play the Stack pitch video');
  const play=()=>{const f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+YT_ID+'?autoplay=1&rel=0&modestbranding=1';f.title='Stack pitch video';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.style.cssText='position:absolute;inset:0;width:100%;height:100%;border:0';$('#vidBox').appendChild(f);p.remove();const sb=$('#sndBtn');if(sb&&sb.classList.contains('on'))sb.click()};
  p.addEventListener('click',play);p.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();play()}})})();
