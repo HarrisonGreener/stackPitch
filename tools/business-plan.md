@@ -2,7 +2,7 @@
 
 Stack lets people play the vinyl and CDs they own on any device, share them with their household and sell them when they are done. Playing your own records is free; Stack earns when people share (Duo £10, Family £19.99 a month), buy the Puck (from £30) or sell on the Marketplace (8% fee).
 
-Thirteen testers led to six changes. After a six-month Manchester pilot, the plan forecasts £246k revenue in Year 1, £1.4m in Year 2 and £4.6m in Year 3, breaking even in Q3 of Year 2. I am asking for £200,000.
+Thirteen testers led to six changes. After a six-month Manchester pilot, the plan forecasts £246k revenue in Year 1, £1.4m in Year 2 and £4.6m in Year 3, breaking even in Q3 of Year 2. I am seeking £200,000 from an angel investor for negotiable equity.
 
 Sections 2 to 12 follow the Lean Canvas (Maurya, 2012).
 
@@ -41,7 +41,7 @@ Independent record shops grew to 499 in 2025 (Paine, 2026). Among 2,500+ vinyl f
 
 ## 5. Early adopters
 
-Following Rogers (2003), Stack targets early adopters first: Manchester collectors aged 18 to 35 who buy records monthly, own 50 or more, already stream and share a home. Second-hand shops are early adopters on the selling side. Testers who fit: a vinyl shop owner (P1), a 20-year-old sharing with her sister (P2) and two 21-year-old student collectors who asked for its release (P12, P13).
+Following Rogers (2003), Stack targets early adopters first: Manchester collectors aged 18 to 35 who buy records monthly, own 50 or more, already stream and share a home. Second-hand shops are early adopters on the selling side. Testers who fit include P1, P2, P12 and P13 (Appendix A).
 
 ## 6. Solution
 
@@ -51,7 +51,7 @@ The top three features:
 2. **Family Stack:** one shared collection for the household.
 3. **Marketplace:** sell records with ownership transfer, so the digital copy moves to the buyer.
 
-The prototype at [harrisongreener.github.io/stack](https://harrisongreener.github.io/stack/) tests whether people understand and want these features.
+The prototype at [harrisongreener.github.io/stack](https://harrisongreener.github.io/stack/) tests these features.
 
 ## 7. Unique value proposition and high-level concept
 
@@ -61,7 +61,7 @@ The prototype at [harrisongreener.github.io/stack](https://harrisongreener.githu
 
 ## 8. Unfair advantage
 
-An app can be copied, so the prototype is not the advantage. Harder to copy are:
+Harder to copy than the app itself:
 
 - **The Puck:** hardware linking a real turntable to the app.
 - **Record shop partnerships:** built shop by shop.
@@ -78,6 +78,8 @@ The first users come from the record shop counter: shops get free listing of the
 3. **Weeks 9–12:** a listening party and invite-a-friend. Goal: 100 people and 10 paying homes.
 
 This follows Sarasvathy's (2001) effectual logic: build from existing contacts before paying for advertising.
+
+**Growth after 90 days (Appendix D):** 20 Manchester shops, uni vinyl societies and household invites in Year 1; the North West and paid social in Year 2; the UK in Year 3.
 
 ## 10. Revenue streams
 
@@ -99,7 +101,7 @@ This follows Sarasvathy's (2001) effectual logic: build from existing contacts b
 
 **Variable costs.** Rights holders take two-thirds of sharing revenue, as with Spotify (Del Fabbro, 2025). Puck parts cost £15–22 at 1,000 units (LionCircuits, no date; Andertons, no date), plus £4 packaging and shipping. Card fees are 1.5% + 20p (Hammond, 2026); hosting is about 10p per person a month.
 
-**Fixed costs.** People, marketing and overheads: £131k in Year 1.
+**Fixed costs.** £131k in Year 1, broken down in Appendix E.
 
 **Customer acquisition cost.** £30k of Year 1 marketing ÷ 2,125 new paying homes = about £14; lifetime value is six times that, above the 3:1 usually seen as healthy. The Puck sells near cost on purpose (Einstein, 2015).
 
@@ -116,36 +118,29 @@ This follows Sarasvathy's (2001) effectual logic: build from existing contacts b
 
 ## 13. Customer research and validation
 
-Stack was developed through Ries's (2011) build, measure, learn loop. Thirteen people aged 20 to 65 tested the prototype between October and December 2026, mostly friends and family, which biases feedback positively. Six changes followed (Appendix A):
+Stack was developed through Ries's (2011) build, measure, learn loop. Thirteen people aged 20 to 65 tested the prototype between October and December 2026, with ethics approval from Alex Hughes, mostly friends and family, which biases feedback positively. Six changes followed (Appendix A), including a warm 1970s palette, a £30 Puck, an intro film, Friends and the Marketplace.
 
-- **Brand:** the black and orange scheme resembled an adult website's branding, so Stack moved to a warm 1970s palette.
-- **Price:** the Puck dropped from £70 to £30.
-- **Clarity:** an intro film, and list and crate views.
-- **Features:** Friends and the Marketplace.
+My own testing made Solo free (Appendix B). Desk research challenged the idea: under 25% of vinyl download codes are redeemed (Henshall, 2019), so Stack must offer more than a digital copy.
 
-My own testing made Solo free (Appendix B). Desk research challenged the idea: under 25% of vinyl download codes are redeemed (Henshall, 2019), so Stack must offer more than a digital copy. Next: testing willingness to pay for Duo and Family.
+**Willingness to pay.** Told the prices (about £5 a person), 8 of 13 testers would pay to share, calling it cheaper than streaming (Spotify charges £17.99 and £21.99; Spotify, no date); 5 would stay free. Friends and family likely overstate this, so the forecast assumes only 1 in 8 pay. Next: testing prices with strangers.
 
 ## 14. Operations, people, legal, ethical and data obligations, sustainability
 
-**Operations and people.** I run product and partnerships, hiring a developer in Year 1, then a partnerships lead, second developer and support in Year 2. A contract manufacturer makes Pucks in small batches.
+**Founder and team.** A freelance web developer and designer with an eye for user experience, I came up with Stack, built the prototype and pitch site, designed the brand and ran the testing. I am new to the music industry, so an industry adviser and a Year 2 partnerships lead fill that gap. A developer joins in Year 1; a contract manufacturer makes Pucks.
 
-- **Music licensing:** owning a record gives no right to stream or copy it; the UK private copying exception was quashed in 2015 (GOV.UK, 2015), so even Puck recordings need licences. Stack launches only with label and publisher licences, paying royalties on every play.
+- **Music licensing:** owning a record gives no right to stream or copy it; the UK private copying exception was quashed in 2015 (GOV.UK, 2015), so even Puck recordings need licences. Stack launches only with licences, paying royalties on every play. Labels hold the power, so Stack offers what they lack: plays only by people who bought the record, more record sales and ownership data. The route: songwriting rights from PRS for Music (from £193 a year; PRS for Music, 2025), independent labels through Merlin (IMPALA, no date), then majors with pilot data.
 - **Product safety:** UKCA and CE marking, and WEEE take-back rules.
 - **Consumer rights:** Marketplace payments are held until the record arrives.
 
-**Customer data.** Stack is a data controller under UK GDPR and the Data Protection Act 2018, registered with the ICO (£52 a year; ICO, 2025).
+**Customer data.** Stack is a data controller under UK GDPR and the Data Protection Act 2018, registered with the ICO (£52 a year; ICO, 2025). Appendix F sets out what it collects and why, how it is stored and users’ rights.
 
-- **What and why:** account details, collections and Marketplace addresses to provide the service (contract); listening-based recommendations, marketing emails and non-essential cookies only with consent, as PECR requires.
-- **Storage:** UK-hosted, encrypted servers with role-based staff access. Card details go straight to Stripe, never to Stack.
-- **Retention and rights:** closed accounts are deleted within 30 days; sales records are kept six years for HMRC. Users can download or delete their data in the app; breaches are reported to the ICO within 72 hours.
-
-**Sustainability.** Selling records on keeps vinyl in use. The Puck uses a recycled case and minimal packaging, and is repaired before being replaced.
+**Sustainability.** Reselling keeps vinyl in use; the Puck has a recycled case and minimal packaging, and is repaired, not replaced.
 
 ## 15. Finances, funding and milestones
 
-People grow steadily: 1,000 after the pilot, then about 20,000, 100,000 and 300,000 by the ends of Years 1, 2 and 3.
+People grow: 1,000 after the pilot, then about 20,000, 100,000 and 300,000 by the ends of Years 1, 2 and 3: about 28%, 14% and 10% a month (Appendix D).
 
-| | Year 1 | Year 2 | Year 3 |
+|  | Year 1 | Year 2 | Year 3 |
 | --- | --- | --- | --- |
 | Average people on Stack | 10,000 | 60,000 | 200,000 |
 | Revenue | £246k | £1.42m | £4.63m |
@@ -153,19 +148,17 @@ People grow steadily: 1,000 after the pilot, then about 20,000, 100,000 and 300,
 | Fixed costs | £131k | £314k | £718k |
 | **Profit** | **−£75k** | **£18k** | **£382k** |
 
-**Cashflow and break-even.** Stack loses money through Year 1 while it grows. Year 2 hires take cash to −£150k in Q2, then Stack makes a quarterly profit from Q3 of Year 2: break-even (Appendix C).
+**Cashflow and break-even.** Year 1 losses and Year 2 hires take cash to −£150k by Year 2 Q2, with net burn peaking at £12k a month; every quarter from Q3 is profitable (Appendix C).
 
-**Scenarios for Year 2.** Bad case (half the paying homes and Puck buyers): −£187k. Expected: +£18k. Good: +£221k.
-
-**Funding.** £200,000 from angel investors plus a Start Up Loan: £30,000 for the pilot (500 Pucks £10k, case mould £10k, safety testing £5k, marketing £3k, hosting and licensing £2k) and £170,000 working capital, covering the £150k low point with a £50k buffer.
+**Funding.** £200,000 from an angel investor for a negotiable equity stake (Appendix E): £30,000 builds the Puck and runs the pilot, £120,000 covers losses until break-even, £20,000 pays label advances and £30,000 is left as a buffer.
 
 **Milestones.** Pilot month 6: five shops, 1,000 people, 125 paying homes. End of Year 1: 20,000 people. Year 2: the North West and break-even. Year 3: the UK.
 
 ## 16. Backup plan
 
-If no label licences are agreed by the end of the pilot, Stack launches as a better-designed alternative to Discogs. People log the records they own through the Discogs API, organise them in Stack's interface, and play a 30-second preview of each track from Apple Music and Deezer, as the prototype already does. They can still share and sell through the Marketplace.
+If no label licences are agreed by the end of the pilot, Stack launches as a better-designed alternative to Discogs. People log their records through the Discogs API and play 30-second previews from Apple Music and Deezer, as the prototype does, and can still share and sell.
 
-This version costs £5 a month. With no royalties to pay, Stack keeps over 90% of it after card fees and hosting, so it needs far fewer paying users to break even. Licensing talks continue, so streaming can be added later.
+It costs £5 a month. With no royalties, Stack keeps over 90%, so far fewer paying users are needed. Licensing talks continue.
 
 ## References {.refs}
 
@@ -185,6 +178,8 @@ Henshall, M. (2019) 'Are vinyl download cards dead?', *Sound Matters*, 30 Septem
 
 ICO (Information Commissioner's Office) (2025) *Data protection fee guide*, 9 September. Available at: https://ico.org.uk/fee-guide (Accessed: 2 December 2026).
 
+IMPALA (no date) *Merlin*. Available at: https://www.impalamusic.org/merlin/ (Accessed: 16 December 2026).
+
 Jones, A. (2023) 'Half of vinyl buyers in the US don't have a record player, new study shows', *Consequence*, 28 April. Available at: https://consequence.net/2023/04/half-vinyl-buyers-record-player-study/ (Accessed: 26 October 2026).
 
 Kim, W.C. and Mauborgne, R. (2005) *Blue ocean strategy*. Boston, MA: Harvard Business School Press.
@@ -203,6 +198,8 @@ Paine, A. (2026) 'ERA research shows record shops increasing share of vinyl sale
 
 Porter, M.E. (2008) 'The five competitive forces that shape strategy', *Harvard Business Review*, 86(1), pp. 78–93.
 
+PRS for Music (2025) *Limited Online Music Licence (LOML) guide*. Available at: https://www.prsformusic.com/-/media/files/prs-for-music/licensing/online-licensing/loml-guide (Accessed: 16 December 2026).
+
 Ries, E. (2011) *The lean startup*. London: Portfolio Penguin.
 
 Roberts, B. (2017) 'Want to record vinyl to your phone? There's an app for that', *What Hi-Fi?*, 11 August. Available at: https://www.whathifi.com/news/want-to-record-vinyl-to-your-phone-theres-app (Accessed: 26 October 2026).
@@ -210,6 +207,8 @@ Roberts, B. (2017) 'Want to record vinyl to your phone? There's an app for that'
 Rogers, E.M. (2003) *Diffusion of innovations*. 5th edn. New York: Free Press.
 
 Sarasvathy, S.D. (2001) 'Causation and effectuation: toward a theoretical shift from economic inevitability to entrepreneurial contingency', *Academy of Management Review*, 26(2), pp. 243–263.
+
+Spotify (no date) *Premium plans*. Available at: https://www.spotify.com/gb/premium/ (Accessed: 16 December 2026).
 
 ## AI-use acknowledgement
 
@@ -241,7 +240,7 @@ I used Claude through a plugin in Visual Studio Code to code the Stack prototype
 
 ## Appendix C: cashflow by quarter, pilot to Year 2
 
-| | Pilot | Y1 Q1 | Y1 Q2 | Y1 Q3 | Y1 Q4 | Y2 Q1 | Y2 Q2 | Y2 Q3 | Y2 Q4 |
+|  | Pilot | Y1 Q1 | Y1 Q2 | Y1 Q3 | Y1 Q4 | Y2 Q1 | Y2 Q2 | Y2 Q3 | Y2 Q4 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Revenue | – | £20k | £45k | £74k | £108k | £183k | £305k | £412k | £518k |
 | Costs | £30k | £48k | £68k | £90k | £115k | £220k | £314k | £393k | £473k |
@@ -249,3 +248,70 @@ I used Claude through a plugin in Visual Studio Code to code the Stack prototype
 | Cash position | −£30k | −£58k | −£81k | −£97k | −£105k | −£142k | −£150k | −£132k | −£87k |
 
 Cash position before the £200,000 investment; figures rounded. The pitch deck, prototype and video are linked from the pitch site.
+
+## Appendix D: growth plan and funnel
+
+Year 1 needs about 19,000 new people: 17,000 sign up themselves and about 2,000 join through household invites. One in eight sign-ups pays to share, as the forecast assumes.
+
+| Funnel stage, Year 1 | People | Rate |
+| --- | --- | --- |
+| Reached through shops, campus and social media | 170,000 | – |
+| Sign up and add a first record (free) | 17,000 | 10% of those reached |
+| Join through a household invite | 2,000 | – |
+| Pay to share (Duo or Family) | 2,125 homes | 1 in 8 sign-ups |
+| Buy a Puck | 850 homes | 40% of paying homes |
+
+| Where Year 1 sign-ups come from | People | How |
+| --- | --- | --- |
+| Partner shops, 5 growing to 20 | 6,000 | Counter sign-ups, stickers in record sleeves, free listing of second-hand stock |
+| Uni vinyl societies and listening parties | 3,000 | Society partnerships and monthly events |
+| Social media and the DJ Selector character | 8,000 | £30k marketing: short videos and paid posts |
+| Household invites | 2,000 | Each Duo or Family home invites the people it lives with |
+
+| Phase | Area | Main channels | People by year end | Monthly growth |
+| --- | --- | --- | --- | --- |
+| Year 1 | Manchester | 20 shops, uni societies, listening parties, social media | 20,000 | About 28% |
+| Year 2 | North West: Liverpool, Preston, Lancaster | 60 shops, paid social, invites | 100,000 | About 14% |
+| Year 3 | UK | Record shops nationwide, press, Record Store Day | 300,000 | About 10% |
+
+## Appendix E: costs, funding and runway
+
+| Fixed cost | Year 1 | Year 2 |
+| --- | --- | --- |
+| Founder salary | £24k | £28k |
+| Developers | £28k (one, from Q2) | £90k (two) |
+| Partnerships lead | – | £35k |
+| Customer support | – | £25k |
+| Employer costs | £5k | £20k |
+| Marketing | £30k | £70k |
+| Licensing and legal | £20k | £20k |
+| Accountancy, insurance and ICO | £6k | £10k |
+| Software and workspace | £10k | £16k |
+| Other | £8k | – |
+| Total | £131k | £314k |
+
+Year 3’s £718k adds UK-wide marketing and a larger team.
+
+| Use of the £200,000 | Amount |
+| --- | --- |
+| Pilot: 500 Pucks £10k, case mould £10k, safety testing £5k, marketing £3k, hosting and licensing £2k | £30k |
+| Losses from Year 1 Q1 to Year 2 Q2 | £120k |
+| Label licence advances | £20k |
+| Buffer | £30k |
+| Total | £200k |
+
+| Measure | Figure |
+| --- | --- |
+| Gross burn at the start of Year 1 | £16k a month |
+| Net burn in Year 1 | £9k a month in Q1, falling to £3k in Q4 |
+| Peak net burn | £12k a month in Year 2 Q1, while hiring |
+| Runway | The £200,000 lasts to break-even in Year 2 Q3, about two years after the pilot starts, with £30k left |
+| Revenue growth | Up 477% in Year 2 and 226% in Year 3 |
+
+Year 2 scenarios: bad case (half the paying homes and Puck buyers) −£187k, expected +£18k, good +£221k. In the bad case the buffer is not enough, so Stack delays Year 2 hires and marketing or moves to the backup plan.
+
+## Appendix F: customer data
+
+- **What and why:** account details, collections and Marketplace addresses to provide the service (contract); listening-based recommendations, marketing emails and non-essential cookies only with consent, as PECR requires.
+- **Storage:** UK-hosted, encrypted servers with role-based staff access. Card details go straight to Stripe, never to Stack.
+- **Retention and rights:** closed accounts are deleted within 30 days; sales records are kept six years for HMRC. Users can download or delete their data in the app; breaches are reported to the ICO within 72 hours.
