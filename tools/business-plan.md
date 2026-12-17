@@ -37,7 +37,7 @@ Following Blue Ocean thinking (Kim and Mauborgne, 2005), Stack avoids competing 
 | Serviceable: UK vinyl sales | £174.7m, up 19.9%, highest in about 30 years (BPI, 2026) |
 | Obtainable: Stack's Year 3 revenue | £4.6m, equal to 2.6% of UK vinyl spend |
 
-Independent record shops grew to 499 in 2025 (Paine, 2026). Among 2,500+ vinyl fans surveyed, 84% of Gen Z buy in-store and 76% buy monthly (Music Week, 2025). Half of US vinyl buyers own no record player (Jones, 2023), so people buy to own and listen elsewhere. Manchester has 552,000 residents with a median age of 31 (Manchester City Council, n.d.); Year 1's 10,000 users is under 2% of them.
+Independent record shops grew to 499 in 2025 (Paine, 2026). Among 2,500+ vinyl fans surveyed, 84% of Gen Z buy in-store and 76% buy monthly (Music Week, 2025). Half of US vinyl buyers own no record player (Jones, 2023), so people buy to own and listen elsewhere. Manchester has 552,000 residents with a median age of 31 (Manchester City Council, n.d.); Year 1's 20,000 people are under 4% of them.
 
 ## 5. Early adopters
 
@@ -142,7 +142,7 @@ Stack has 1,000 people after the pilot and about 20,000, 100,000 and 300,000 by 
 
 |  | Year 1 | Year 2 | Year 3 |
 | --- | --- | --- | --- |
-| Average people on Stack | 10,000 | 60,000 | 200,000 |
+| Average people across the year | 10,000 | 60,000 | 200,000 |
 | Revenue | £246k | £1.42m | £4.63m |
 | Variable costs | £190k | £1.09m | £3.53m |
 | Fixed costs | £131k | £314k | £718k |
